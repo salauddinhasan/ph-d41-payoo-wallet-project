@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>payoo-wallet-project login page</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- Google Font Example (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- main css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- login section -->
+    <section
+      id="login"
+      class="w-full min-h-screen flex items-center justify-center bg-gray-100"
+    >
+      <div class="card bg-base-100 w-full max-w-md mx-auto shrink-0 shadow-2xl">
+        <div class="card-body">
+          <fieldset class="fieldset">
+            <label class="label">Name: </label>
+            <input
+              id="inputName"
+              type="text"
+              class="input border border-gray-300 w-full"
+              placeholder="Name"
+            />
+
+            <label class="label">Email: </label>
+            <input
+              id="inputEmail"
+              type="email"
+              class="input border border-gray-300 w-full"
+              placeholder="Email"
+            />
+
+            <label class="label">4 digit Pin</label>
+            <input
+              id="inputPin"
+              type="password"
+              class="input border border-gray-300 w-full"
+              placeholder="Enter 4 digit pin"
+            />
+            <div></div>
+
+            <button
+              id="login-btn"
+              class="btn btn-neutral mt-4 border border-gray-300 w-full"
+            >
+              Login
+            </button>
+          </fieldset>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
